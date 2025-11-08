@@ -1,0 +1,7 @@
+# AutoNetScan requirements file
+# This project uses only Python's standard library.
+# No pip packages are required to run it.
+
+# Optional (for GUI popup functionality):
+#   Linux: sudo apt install python3-tk
+#   Windows: tkinter comes preinstalled with Python
